@@ -1,0 +1,30 @@
+name: MusicApp
+options:
+  bundleIdPrefix: com.gaychou
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  MusicApp:
+    type: application
+    platform: iOS
+    sources:
+      - MusicApp
+    settings:
+      base:
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: ""
+    info:
+      path: MusicApp/Info.plist
+      properties:
+        CFBundleDisplayName: 音乐
+        UILaunchScreen: {}
+        NSMicrophoneUsageDescription: 用于K歌模式录制人声
+schemes:
+  MusicApp:
+    build:
+      targets:
+        MusicApp: all
+    run:
+      config: Release
