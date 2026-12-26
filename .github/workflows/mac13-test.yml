@@ -1,0 +1,9 @@
+name: mac13-test
+on:
+  workflow_dispatch:
+jobs:
+  t:
+    runs-on: macos-13
+    steps:
+      - name: ok
+        run: echo hi && sw_vers
