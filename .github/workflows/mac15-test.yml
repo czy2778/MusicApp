@@ -1,9 +1,0 @@
-name: mac15-test
-on:
-  workflow_dispatch:
-jobs:
-  t:
-    runs-on: macos-15
-    steps:
-      - name: ok
-        run: echo hi && sw_vers
